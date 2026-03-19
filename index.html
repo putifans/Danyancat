@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Imágenes Actualizada</title>
+    
+    <script>(function(s){s.dataset.zone='10273223',s.src='https://groleegni.net/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+    
+    <script>(function(s){s.dataset.zone='10273227',s.src='https://gizokraijaw.net/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+    
+    <script>(function(s){s.dataset.zone='10273218',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+
+    <style>
+      body { 
+        margin: 0; 
+        font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
+        background-color: #f0f2f5;
+      }
+      
+      .image-column {
+        display: flex;
+        flex-direction: column;
+        align-items: center; 
+        gap: 30px;           
+        padding: 20px;
+      }
+
+      .image-card {
+        background: #ffffff;
+        border-radius: 15px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        padding: 15px;
+        width: 100%;
+        max-width: 500px;
+        transition: transform 0.2s ease-in-out;
+        border: 1px solid #e1e4e8;
+        text-align: center;
+      }
+
+      .image-card:hover {
+        transform: translateY(-5px);
+      }
+
+      .image-card img {
+        display: block;
+        width: 100%;         
+        height: auto;        
+        border-radius: 10px;
+        margin-bottom: 15px;
+      }
+
+      .btn-download {
+        display: inline-block;
+        background-color: #28a745;
+        color: white;
+        text-decoration: none;
+        padding: 12px 30px;
+        border-radius: 50px;
+        font-weight: 600;
+        transition: background 0.3s ease;
+      }
+
+      .btn-download:hover {
+        background-color: #218838;
+      }
+    </style>
+</head>
+<body>
+
+  <div id="image-list-container" class="image-column"></div>
+
+  <script>
+    const imagenes = [
+      "https://qu.ax/LCZ1U.jpg", "https://qu.ax/VrLYa.jpg", "https://qu.ax/Wp1Np.jpg",
+      "https://qu.ax/dHu59.jpg", "https://qu.ax/Jy3Fb.jpg", "https://qu.ax/bDtAJ.jpg",
+      "https://qu.ax/cJPs3.jpg", "https://qu.ax/6dXXj.jpg", "https://qu.ax/4o2hO.jpg",
+      "https://qu.ax/8kSS1.jpg", "https://qu.ax/JcvBU.jpg", "https://qu.ax/wcWuN.jpg",
+      "https://qu.ax/KLwrB.jpg", "https://qu.ax/U1Mvi.jpg", "https://qu.ax/kCPOW.jpg",
+      "https://qu.ax/uzKte.jpg", "https://qu.ax/bDnqA.jpg", "https://qu.ax/pgAM8.jpg",
+      "https://qu.ax/b4gHI.jpg", "https://qu.ax/AuUxG.jpg", "https://qu.ax/RBN9y.jpg",
+      "https://qu.ax/bHCB1.jpg", "https://qu.ax/A0fVa.jpg", "https://qu.ax/g78cK.jpg",
+      "https://qu.ax/ywRHq.jpg", "https://qu.ax/UjiSI.jpg", "https://qu.ax/rMAOB.jpg",
+      "https://qu.ax/rLYL8.jpg", "https://qu.ax/Bnakc.jpg", "https://qu.ax/BJR4s.jpg",
+      "https://qu.ax/1gq9v.jpg"
+    ];
+
+    const container = document.getElementById('image-list-container');
+
+    imagenes.forEach((url, index) => {
+      const card = document.createElement('div');
+      card.className = 'image-card';
+      
+      card.innerHTML = `
+        <img src="${url}" alt="Imagen ${index + 1}" loading="lazy">
+        <a href="${url}" download="imagen_${index + 1}.jpg" target="_blank" class="btn-download">
+          Descargar Imagen
+        </a>
+      `;
+      
+      container.appendChild(card);
+    });
+  </script>
+
+</body>
+</html>
